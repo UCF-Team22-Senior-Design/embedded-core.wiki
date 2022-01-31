@@ -24,6 +24,14 @@ An outgoing `NetworkMessage` is created via the `NetworkMessage(String outTag, S
 
 # What are our known message tags?
 We don't have a full tag description written yet, but this table below will be updated with information as we develop our system further.
-| Tag | Description | Data |
-| -: | :- | :- |
-| dummy | This is a dummy tag, we have no data yet | Anything |
+| Tag | Description | Typical Data |
+| :- | :- | :- |
+| PAIR_REQUEST  | A target broadcasts this to the network when it is hit by a laser in pairing mode. | N/A |
+| PAIR_REJECT   | Sent by the controller to a specific target when its pairing request fails.        | Reason |
+| PAIR_ACCEPTED | Sent by the controller to a specific target when its pairing request passes.       | Network Information |
+| PAIR_COMPLETE | Broadcasted by the controller when the user exits the pairing mode.                | N/A |
+| TARGET_HIT    | Sent by a target to the controller when the target detects a laser hit.            | N/A |
+| TARGET_IGNITE | Sent by the controller to a specific target, "turning on" the target.              | Effect Code |
+| TARGET_EXTINGUISH | Sent by the controller to a specific target, "turning off" that target.        | Effect Code |
+| GAME_START    | Broadcast by the controller to the whole network, signaling the start of gameplay. | Start Time |
+| GAME_END      | Broadcast by the controller to the whole network, signaling the end of gameplay.   | N/A |
