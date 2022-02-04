@@ -1,6 +1,6 @@
 # Laser Manager
 
-# Description
+## Description
 The Laser Manager is responsible for listening to the input trigger event to turn on/off the laser.
 
 ## Functions
