@@ -1,5 +1,6 @@
 # Managers
 [Managers Overview](Managers-Overview)
+* [Audio Manager](Audio-Manager)
 * [Input Manager](Input-Manager)
 * [Laser Manager](Laser-Manager)
 # Other
