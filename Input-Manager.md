@@ -7,7 +7,7 @@ The following table contains the set of `InputSource` options available
 | InputSource | Platform | Description | Pin |
 | -: | :- | :- | :- |
 | `BUTTON_LEFT` | Controller | The left input button on the controller, used for navigating menus. | 36 |
-| `BUTTON_RIGHT` | Controller | The right input button on the controller, used for navigating menus. | 37 |
+| `BUTTON_RIGHT` | Controller | The right input button on the controller, used for navigating menus. | 39 |
 | `BUTTON_TRIGGER` | Controller | The primary trigger button on the controller, used for navigating menus and for gameplay. | 22 |
 | `BUTTON_PAIR` | Target | The Pairing button on the target, used for setting the device into a "Pairing" state | 36 |
 | `PHOTOTRANSISTOR` | Target | The phototransistor on the target, used for detecting laser hits on the target. | 18 |
