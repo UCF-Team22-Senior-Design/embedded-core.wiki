@@ -1,8 +1,6 @@
-# Input Manager
-
 The Input Manager is responsible for establishing input pins and recording input events, as well as distributing input events to any other manager or module that needs it.
 
-## Input Sources
+# Input Sources
 The following table contains the set of `InputSource` options available
 | InputSource | Platform | Description | Pin |
 | -: | :- | :- | :- |
